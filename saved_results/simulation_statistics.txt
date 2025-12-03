@@ -1,0 +1,26 @@
+============================================================
+SIMULATION STATISTICS REPORT
+============================================================
+
+--- Power Generation ---
+Total Energy Generated:     2630.28 Wh (2.6303 kWh)
+Average Power:              109.52 W
+Maximum Power:              345.78 W
+Minimum Power:              0.00 W
+
+--- Orbit Information ---
+Orbit Period:               1.6115 hours (96.69 minutes)
+Total Orbits completed during the simulation :   14.893
+Average Power per Orbit (Overall):    109.59 W
+
+--- Simulation Details ---
+Simulation Duration:        24.00 hours
+Time Step:                  60.0 seconds
+Total Time Steps:           1441
+
+--- Eclipse Information ---
+Percentage Time in Eclipse (Entire simulation ):            34.28%
+Percentage Sunlit Time (Entire  Simulation):                65.72%
+
+============================================================
+

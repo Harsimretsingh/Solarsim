@@ -1,0 +1,7 @@
+poliastro
+skyfield
+numpy
+matplotlib
+pandas
+astropy
+tkinter
